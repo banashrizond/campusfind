@@ -57,3 +57,5 @@ The goal is to make lost-and-found services easier and more accessible, starting
 ---
 
 **Built with the aim of helping people find what they've lost.**
+
+Try CampusFind here: https://venerable-gumption-6d7304.netlify.app/
